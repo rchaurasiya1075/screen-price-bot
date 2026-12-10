@@ -1,0 +1,18 @@
+{
+  "buy_target": 100.0,
+  "sell_target": 150.0,
+  "price_box": [200, 450, 450, 520],
+  "buy_btn": [250, 1800],
+  "sell_btn": [800, 1800],
+  "confirm_btn": null,
+  "poll_interval_sec": 0.5,
+  "cooldown_sec": 2.5,
+  "confirm_delay_sec": 1.0,
+  "invert_image": false,
+  "tesseract_cmd": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+  "log_file": "bot.log",
+  "enable_state_lock": true,
+  "dry_run": true,
+  "min_valid_price": 1.0,
+  "max_valid_price": 100000.0
+}

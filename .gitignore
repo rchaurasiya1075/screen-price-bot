@@ -1,0 +1,9 @@
+config.json
+bot.log
+*.log
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
